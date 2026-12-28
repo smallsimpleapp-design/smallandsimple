@@ -18,4 +18,4 @@ Static website for Small&Simple Android apps.
 4. Add its privacy page to `privacy/` and link it from `privacy-policy.html`.
 5. Update the home and detail page YouTube links when the app has a channel or playlist.
 
-Shared site styling lives in `assets/site.css`; `assets/media.css` holds responsive video layout rules.
+Shared site styling lives in `assets/site.css`; `assets/media.css` holds page-specific media and policy layouts, and `assets/mobile.css` applies shared small-screen refinements.
