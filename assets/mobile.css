@@ -1,0 +1,88 @@
+/* Shared small-screen layout refinements */
+@media (max-width: 760px) {
+  body { overflow-x: hidden; }
+  .wrap { width: min(100% - 36px, 620px); }
+  .site-header { min-height: 74px; height: auto; padding: 12px 0; gap: 12px; }
+  .site-header .brand { width: clamp(132px, 42vw, 190px); flex: 0 1 auto; }
+  .site-header nav { gap: clamp(9px, 3vw, 18px); flex: 0 0 auto; }
+  .site-header nav a { font-size: .78rem; white-space: nowrap; }
+  .site-header nav a:nth-child(2) { display: inline; }
+
+  .home-hero { min-height: 570px; padding: 42px 24px 205px; align-items: flex-start; }
+  .hero-copy { width: 100%; max-width: 100%; }
+  .home-hero h1 { max-width: 100%; font-size: clamp(2.45rem, 10.5vw, 3.5rem); }
+  .home-hero .lead { max-width: 35rem; font-size: 1rem; }
+  .hero-app { width: 132px; right: 22px; top: auto; bottom: 30px; transform: rotate(4deg); opacity: 1; }
+  .hero-app-secondary { width: 84px; right: 150px; bottom: 39px; }
+  .hero-app-secondary span { bottom: -26px; font-size: .68rem; }
+  .orbit-one { right: -300px; top: 180px; }
+  .orbit-two { right: -250px; top: 240px; }
+
+  .apps-section { padding: 58px 0 68px; }
+  .section-heading { margin-bottom: 20px; }
+  .app-card { grid-template-columns: 62px minmax(0, 1fr); gap: 14px; padding: 17px; border-radius: 18px; }
+  .app-card-icon { width: 62px; height: 62px; border-radius: 16px; }
+  .app-card-copy { min-width: 0; }
+  .app-card h3 { font-size: 1.25rem; }
+  .app-card-copy > p:not(.app-kicker) { font-size: .9rem; line-height: 1.55; }
+  .app-card > .button { grid-column: 1 / -1; min-height: 46px; width: 100%; padding: 11px 14px; }
+  .tag-row { gap: 6px; }
+  .tag-row span { font-size: .7rem; }
+  .play-catalog { align-items: flex-start; flex-direction: column; padding: 19px; }
+  .play-catalog .button { min-height: 46px; width: 100%; }
+
+  .detail-hero { grid-template-columns: minmax(0, 1fr); gap: 19px; padding: 30px 22px 24px; }
+  .detail-hero-copy { grid-row: 2; min-width: 0; }
+  .app-logo-large { grid-row: 1; justify-self: end; width: clamp(104px, 31vw, 150px); }
+  .detail-hero h1 { font-size: clamp(2.8rem, 13vw, 4rem); }
+  .detail-hero .lead { margin-top: 14px; }
+  .detail-pills { margin-top: 18px; }
+  .detail-actions { gap: 10px; }
+  .detail-actions .button { min-height: 46px; }
+  .detail-section { padding-top: 56px; }
+  .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .feature { padding: 16px; }
+  .feature h3 { font-size: .98rem; }
+  .feature p { font-size: .85rem; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .gallery img { height: clamp(205px, 57vw, 290px); }
+  .gallery figcaption { padding: 10px; font-size: .78rem; }
+  .demo-videos { grid-template-columns: minmax(0, 1fr); }
+  .video-links { flex-direction: column; gap: 8px; }
+  .video-links a { width: 100%; min-height: 46px; }
+  .elemental-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .elemental-gallery .base-shot { grid-column: 1 / -1; }
+  .elemental-gallery img { height: clamp(190px, 53vw, 270px); }
+  .elemental-gallery .base-shot img { height: clamp(230px, 70vw, 340px); }
+  .elemental-gallery figcaption { padding: 10px; font-size: .78rem; }
+  .elemental-cta .detail-actions { flex-direction: column; }
+  .elemental-cta .detail-actions .button { width: 100%; }
+
+  .site-footer { align-items: flex-start; flex-direction: column; padding: 20px 0 24px; }
+  .site-footer div { flex-wrap: wrap; gap: 8px 18px; }
+  .policy-main { padding: 20px 0 45px; }
+  .policy-card { padding: 24px 20px; border-radius: 17px; }
+  .policy-card h1 { font-size: clamp(2rem, 9vw, 3rem); }
+  .policy-card h2 { margin-top: 28px; font-size: 1.2rem; }
+  .policy-card p, .policy-card li { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 420px) {
+  .wrap { width: calc(100% - 28px); }
+  .site-header { gap: 8px; }
+  .site-header .brand { width: clamp(122px, 39vw, 160px); }
+  .site-header nav { gap: 8px; }
+  .site-header nav a { font-size: .72rem; }
+  .home-hero { min-height: 555px; padding: 34px 18px 194px; }
+  .home-hero h1 { font-size: clamp(2.2rem, 11vw, 2.75rem); }
+  .hero-app { width: 118px; right: 16px; bottom: 28px; }
+  .hero-app-secondary { width: 76px; right: 132px; bottom: 37px; }
+  .feature-grid { grid-template-columns: minmax(0, 1fr); }
+  .gallery img { height: 220px; }
+  .elemental-gallery img { height: 185px; }
+  .elemental-gallery .base-shot img { height: 230px; }
+  .detail-hero { padding-inline: 18px; }
+  .detail-actions { align-items: stretch; flex-direction: column; }
+  .detail-actions .button { width: 100%; }
+  .policy-card { padding: 22px 17px; }
+}
